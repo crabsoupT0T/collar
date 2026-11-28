@@ -32,6 +32,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({ onLogin }) => {
           <div className="w-20 h-20 rounded-2xl bg-[#2E7D32]/10 flex items-center justify-center mb-4">
             <Tractor className="w-11 h-11 text-[#2E7D32]" />
           </div>
+          <p className="text-sm font-medium text-gray-500">moo-nitors</p>
           <h1 className="text-3xl font-bold text-gray-900 tracking-tight">Gopala</h1>
           <p className="text-sm text-gray-500 mt-1">Smart Cattle Monitoring</p>
         </div>
